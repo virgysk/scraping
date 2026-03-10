@@ -1,0 +1,41 @@
+
+DATOS AUTOMOTOR
+
+PLACA //  
+
+{
+    "datos": {
+        "placaNumeroUnicoIdentificacion": "DTV877",
+        "claseVehiculo": "AUTOMOVIL",
+        "marcaVehiculo": "RENAULT",
+        "lineaVehiculo": "SANDERO",
+        "carroceria": "HATCH BACK",
+        "color": "GRIS ESTRELLA",
+        "modelo": 2018,
+        "cilindraje": 1598,
+        "capacidadCarga": "420",
+        "numeroMotor": "A812Q016622",
+        "numeroSerie": "9FB5SREB4JM906172",
+        "numeroChasis": "9FB5SREB4JM906172",
+        "vin": "9FB5SREB4JM906172",
+        "origenRegistro": "Importación",
+        "registro": "RNA",
+        "servicio": "Particular",
+        "capacidadPasajeros": "5",
+        "pesoBrutoVehicularKg": 1535,
+        "capacidadCargaTon": 0,
+        "numeroAceptacion": "PV0003201700626",
+        "numeroLevante": "PV0003201700626",
+        "vehiculoInscritoRUNT": "SI",
+        "realizoAutoDeclaracion": "NO",
+        "autoDeclaracionAprobadaOT": "NO",
+        "poseeGravamenes": "NO",
+        "seguroObligatorioVigente": "SI",
+        "revisionTecnicoMecanicaVigente": "SI",
+        "tipoRevision": "RTM y de Emisiones Contaminantes",
+        "certificacionesVigentes": "NO",
+        "estadoRegistroVehiculo": "ACTIVO"
+    },
+    "cantidadRegistros": 1,
+    "puedeGenerarBoletin": false
+}

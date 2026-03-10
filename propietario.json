@@ -1,0 +1,58 @@
+
+
+CONSULTA PERSONA NATURAL 
+
+"tipoDocumento": "CÉDULA CIUDADANÍA",
+        "numeroDocumento": "30667148",
+        "primerNombre": "SOLFADYS",
+        "segundoNombre": null,
+        "primerApellido": "DIAZ",
+        "segundoApellido": "PADILLA",
+        "estadoPersona": "ACTIVA",
+        "celular": null,
+        "correoElectronico": null,
+        "direccion": "CR 7 No 12-17 B/ MANGA",
+        "municipio": "SAN ANTERO - CORDOBA",
+        "principal": "NO",
+        "telefono": "3145836833",
+        "fax": null,
+        "tipoDireccion": "CASA",
+        "estadoDireccion": "ACTIVO",
+        "direccionMigrada": "NO",
+        "fechaRegistro": null
+    }
+]
+
+
+
+CONSULTA DIRECCIONES PERSONA JURIDICA
+
+{
+    "error": false,
+    "descripcionRespuesta": null,
+    "personaJuridica": {
+        "id": 16978070,
+        "nit": "900528103",
+        "correo": "danielvives@gmail.com",
+        "telefono": null,
+        "celular": null,
+        "nombre": "TERRAPIN SAS",
+        "estado": "ACTIVA"
+    },
+    "direcciones": {
+        "direcciones": [
+            {
+                "lugar": "BARRANQUILLA - ATLANTICO",
+                "fecha": null,
+                "direccion": "CR 52 NO 75 - 111 OF 801",
+                "telefono": "3683018",
+                "migrado": null,
+                "estado": "ACTIVO"
+            }
+        ],
+        "totalElements": 1
+    }
+}
+
+
+

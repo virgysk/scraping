@@ -1,0 +1,157 @@
+
+
+CONSULTA VEHICULO(EXISTENCIA DE PLACA) 
+
+
+
+{
+    "informacionVehiculoDTO": {
+        "capacidadCarga": null,
+        "pesoBruto": null,
+        "blindado": "NO",
+        "nivelBlindaje": null,
+        "fechaBlindaje": null,
+        "fechaDesblindaje": null
+    },
+    "listaRtm": [
+        {
+            "numeroRevision": "186506119",
+            "tipoDocumentoCda": "NIT",
+            "numeroDocumentoCda": "900986323",
+            "nombreCda": "CDA MIRAMAR S.A.S.",
+            "tipoRevision": "REVISION TECNICO-MECANICO",
+            "fechaExpedicion": "29/12/2025",
+            "fechaVigencia": "29/12/2026",
+            "duplicado": "NO"
+        },
+        {
+            "numeroRevision": "178062794",
+            "tipoDocumentoCda": "NIT",
+            "numeroDocumentoCda": "900986323",
+            "nombreCda": "CDA MIRAMAR S.A.S.",
+            "tipoRevision": "REVISION TECNICO-MECANICO",
+            "fechaExpedicion": "19/12/2024",
+            "fechaVigencia": "19/12/2025",
+            "duplicado": "NO"
+        },
+        {
+            "numeroRevision": "170456542",
+            "tipoDocumentoCda": "NIT",
+            "numeroDocumentoCda": "900986323",
+            "nombreCda": "CDA MIRAMAR S.A.S.",
+            "tipoRevision": "REVISION TECNICO-MECANICO",
+            "fechaExpedicion": "21/12/2023",
+            "fechaVigencia": "21/12/2024",
+            "duplicado": "NO"
+        }
+    ],
+    "listaCertificados": [],
+    "listaLimitaciones": [],
+    "listaPolizas": [
+        {
+            "numeroPoliza": "92770720",
+            "tipoPoliza": "SOAT",
+            "aseguradora": "COMPAÑIA MUNDIAL DE SEGUROS S A",
+            "fechaInicio": "16/10/2025",
+            "fechaVencimiento": "15/10/2026",
+            "fechaExpedicion": "14/10/2025"
+        },
+        {
+            "numeroPoliza": "114100227960200",
+            "tipoPoliza": "SOAT",
+            "aseguradora": "SEGUROS COMERCIALES BOLIVAR S.A",
+            "fechaInicio": "16/10/2024",
+            "fechaVencimiento": "15/10/2025",
+            "fechaExpedicion": "15/10/2024"
+        },
+        {
+            "numeroPoliza": "114100227960100",
+            "tipoPoliza": "SOAT",
+            "aseguradora": "SEGUROS COMERCIALES BOLIVAR S.A",
+            "fechaInicio": "16/10/2023",
+            "fechaVencimiento": "15/10/2024",
+            "fechaExpedicion": "10/10/2023"
+        },
+        {
+            "numeroPoliza": "84180567",
+            "tipoPoliza": "SOAT",
+            "aseguradora": "COMPAÑIA MUNDIAL DE SEGUROS S A",
+            "fechaInicio": "16/10/2022",
+            "fechaVencimiento": "15/10/2023",
+            "fechaExpedicion": "15/10/2022"
+        },
+        {
+            "numeroPoliza": "81850256",
+            "tipoPoliza": "SOAT",
+            "aseguradora": "COMPAÑIA MUNDIAL DE SEGUROS S A",
+            "fechaInicio": "16/10/2021",
+            "fechaVencimiento": "15/10/2022",
+            "fechaExpedicion": "15/10/2021"
+        },
+        {
+            "numeroPoliza": "79578234",
+            "tipoPoliza": "SOAT",
+            "aseguradora": "COMPAÑIA MUNDIAL DE SEGUROS S A",
+            "fechaInicio": "16/10/2020",
+            "fechaVencimiento": "15/10/2021",
+            "fechaExpedicion": "14/10/2020"
+        },
+        {
+            "numeroPoliza": "77190689",
+            "tipoPoliza": "SOAT",
+            "aseguradora": "COMPAÑIA MUNDIAL DE SEGUROS S A",
+            "fechaInicio": "16/10/2019",
+            "fechaVencimiento": "15/10/2020",
+            "fechaExpedicion": "15/10/2019"
+        },
+        {
+            "numeroPoliza": "75166336",
+            "tipoPoliza": "SOAT",
+            "aseguradora": "COMPAÑIA MUNDIAL DE SEGUROS S A",
+            "fechaInicio": "01/07/2018",
+            "fechaVencimiento": "30/06/2019",
+            "fechaExpedicion": "30/06/2018"
+        },
+        {
+            "numeroPoliza": "17334103",
+            "tipoPoliza": "SOAT",
+            "aseguradora": "COMPAÑIA MUNDIAL DE SEGUROS S A",
+            "fechaInicio": "30/06/2017",
+            "fechaVencimiento": "29/06/2018",
+            "fechaExpedicion": "29/06/2017"
+        }
+    ],
+    "listaAccidentes": [],
+    "listaComparendos": [
+        {
+            "tipoIdentidadPropietario": "Cédula Ciudadanía",
+            "numeroIdentidadPropietario": "30667148",
+            "nombrePropietario": "SOLFADYS  DIAZ PADILLA",
+            "estado": "SI",
+            "listaLicencias": [
+                {
+                    "numeroLicencia": "30248746",
+                    "categoria": "A2",
+                    "estado": "ACTIVA",
+                    "fechaCancelacion": null
+                },
+                {
+                    "numeroLicencia": "7840837",
+                    "categoria": "B1",
+                    "estado": "INACTIVA",
+                    "fechaCancelacion": null
+                },
+                {
+                    "numeroLicencia": "253070003429996",
+                    "categoria": "A2",
+                    "estado": "INACTIVA",
+                    "fechaCancelacion": null
+                }
+            ]
+        }
+    ],
+    "error": false,
+    "codigoResultado": "EXITOSO",
+    "descripcionRespuesta": null,
+    "fecha": null
+}
