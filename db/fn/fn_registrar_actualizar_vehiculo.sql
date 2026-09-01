@@ -1,41 +1,46 @@
+-- FUNCTION: operacion.fn_registrar_actualizar_vehiculo(character varying, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text)
+
+-- DROP FUNCTION IF EXISTS operacion.fn_registrar_actualizar_vehiculo(character varying, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text, text);
+
 CREATE OR REPLACE FUNCTION operacion.fn_registrar_actualizar_vehiculo(
-    p_nro_placa VARCHAR(20),
-    p_clase_vehiculo TEXT,
-    p_marca_vehiculo TEXT,
-    p_linea_vehiculo TEXT,
-    p_carroceria TEXT,
-    p_color TEXT,
-    p_modelo TEXT,
-    p_cilindraje TEXT,
-    p_capacidad_carga TEXT,
-    p_numero_motor TEXT,
-    p_numero_serie TEXT,
-    p_numero_chasis TEXT,
-    p_vin TEXT,
-    p_origen_registro TEXT,
-    p_registro TEXT,
-    p_servicio TEXT,
-    p_capacidad_pasajeros TEXT,
-    p_peso_bruto_vehicular_kg TEXT,
-    p_capacidad_carga_ton TEXT,
-    p_numero_aceptacion TEXT,
-    p_numero_levante TEXT,
-    p_vehiculo_inscrito_runt TEXT,
-    p_realizo_auto_declaracion TEXT,
-    p_auto_declaracion_aprobada_ot TEXT,
-    p_posee_gravamenes TEXT,
-    p_soat_vigente TEXT,
-    p_rtm_vigente TEXT,
-    p_tipo_revision TEXT,
-    p_certificaciones_vigentes TEXT,
-    p_estado_registro_vehiculo TEXT,
-    OUT success BOOLEAN,
-    OUT msg TEXT,
-    OUT id_vehiculo BIGINT
-)
-LANGUAGE plpgsql
-AS
-$$
+    p_nro_placa character varying,
+    p_clase_vehiculo text,
+    p_marca_vehiculo text,
+    p_linea_vehiculo text,
+    p_carroceria text,
+    p_color text,
+    p_modelo text,
+    p_cilindraje text,
+    p_capacidad_carga text,
+    p_numero_motor text,
+    p_numero_serie text,
+    p_numero_chasis text,
+    p_vin text,
+    p_origen_registro text,
+    p_registro text,
+    p_servicio text,
+    p_capacidad_pasajeros text,
+    p_peso_bruto_vehicular_kg text,
+    p_capacidad_carga_ton text,
+    p_numero_aceptacion text,
+    p_numero_levante text,
+    p_vehiculo_inscrito_runt text,
+    p_realizo_auto_declaracion text,
+    p_auto_declaracion_aprobada_ot text,
+    p_posee_gravamenes text,
+    p_soat_vigente text,
+    p_rtm_vigente text,
+    p_tipo_revision text,
+    p_certificaciones_vigentes text,
+    p_estado_registro_vehiculo text,
+    OUT success boolean,
+    OUT msg text,
+    OUT id_vehiculo bigint)
+    RETURNS record
+    LANGUAGE 'plpgsql'
+    COST 100
+    VOLATILE PARALLEL UNSAFE
+AS $BODY$
 BEGIN
     INSERT INTO operacion.vehiculos AS v (
         nro_placa,
@@ -137,7 +142,6 @@ BEGIN
     RETURNING v.id_vehiculo
     INTO id_vehiculo;
 
-
     -- --------------------------------------------------
     -- ACTUALIZAMOS EL ESTADO DE LA PLACA
     -- --------------------------------------------------
@@ -154,4 +158,4 @@ EXCEPTION WHEN OTHERS THEN
     msg := SQLERRM;
     id_vehiculo := NULL;
 END;
-$$;
+$BODY$;

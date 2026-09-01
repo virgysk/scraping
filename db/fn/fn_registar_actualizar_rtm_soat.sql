@@ -178,8 +178,16 @@ BEGIN
     
 
 EXCEPTION WHEN OTHERS THEN
-    success := FALSE;
-    msg := SQLERRM;
+     success := FALSE;
+    
+    -- Personalizamos para el constraint específico de la placa
+    IF SQLSTATE = '23505' AND SQLERRM LIKE '%propietarios_nro_placa_key%' THEN
+        msg := 'La placa ' || p_nro_placa || ' ya está en la tabla propietarios.';
+        success := true;
+    ELSE
+        msg := SQLERRM;
+    END IF;
+    
     id_vehiculo := NULL;
 END;
 $$;

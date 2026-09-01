@@ -1,6 +1,11 @@
+-- DROP FUNCTION IF EXISTS operacion.fn_registar_lote(bigint, bigint, bigint);
+-- DROP FUNCTION IF EXISTS operacion.fn_registar_lote(bigint, bigint);
+
 CREATE OR REPLACE FUNCTION operacion.fn_registar_lote(
     p_id_cliente     BIGINT,
-    p_cant_registros     BIGINT,
+    p_cant_registros BIGINT,
+    p_id_usuario     BIGINT DEFAULT NULL::bigint,
+    p_incluir_runt   BOOLEAN DEFAULT FALSE,
     OUT success      BOOLEAN,
     OUT msg          TEXT,
     OUT id_lote      BIGINT
@@ -57,14 +62,18 @@ BEGIN
         id_cliente_fk,
         id_estado_lote_fk,
         total_registros,
-        registros_procesados
+        registros_procesados,
+        id_usuario_fk,
+        incluir_runt
     )
     VALUES (
         v_id_lote,
         p_id_cliente,
         1, -- estado inicial
         p_cant_registros,
-        0
+        0,
+        p_id_usuario,
+        p_incluir_runt
     );
 
     id_lote := v_id_lote;

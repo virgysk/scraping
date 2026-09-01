@@ -311,23 +311,32 @@ CREATE SEQUENCE operacion.seq_lotes
     NO MAXVALUE
     CACHE 1;
 
-CREATE TABLE operacion.lotes (
-    id_lote BIGINT PRIMARY KEY,
-    fecha_registro TIMESTAMP DEFAULT NOW(),
-    id_cliente_fk INTEGER NOT NULL,
-    id_estado_lote_fk INTEGER NOT NULL,
-    total_registros BIGINT,
-    registros_procesados BIGINT DEFAULT 0,
-    fecha_ultima_actualizacion TIMESTAMP,
-
-    CONSTRAINT fk_lote_cliente
-        FOREIGN KEY (id_cliente_fk)
-        REFERENCES suscripcion.clientes (id_cliente),
-
-    CONSTRAINT fk_lote_estado
-        FOREIGN KEY (id_estado_lote_fk)
-        REFERENCES operacion.estados_lotes (id_estado_lote)
-);
+CREATE TABLE IF NOT EXISTS operacion.lotes
+(
+    id_lote bigint NOT NULL,
+    fecha_registro timestamp without time zone DEFAULT now(),
+    id_cliente_fk integer NOT NULL,
+    id_estado_lote_fk integer NOT NULL,
+    total_registros bigint,
+    registros_procesados bigint DEFAULT 0,
+    fecha_ultima_actualizacion timestamp without time zone,
+    id_usuario_fk bigint,
+    incluir_runt boolean NOT NULL DEFAULT true,
+    origen operacion.origen_lote,
+    CONSTRAINT lotes_pkey PRIMARY KEY (id_lote),
+    CONSTRAINT fk_lote_cliente FOREIGN KEY (id_cliente_fk)
+        REFERENCES suscripcion.clientes (id_cliente) MATCH SIMPLE
+        ON UPDATE NO ACTION
+        ON DELETE NO ACTION,
+    CONSTRAINT fk_lote_estado FOREIGN KEY (id_estado_lote_fk)
+        REFERENCES operacion.estados_lotes (id_estado_lote) MATCH SIMPLE
+        ON UPDATE NO ACTION
+        ON DELETE NO ACTION,
+    CONSTRAINT lotes_id_usuario_fk_fkey FOREIGN KEY (id_usuario_fk)
+        REFERENCES autenticacion.usuarios (id_usuario) MATCH SIMPLE
+        ON UPDATE CASCADE
+        ON DELETE SET NULL
+)
 
 CREATE TABLE operacion.placas (
     id_placa SERIAL PRIMARY KEY,
